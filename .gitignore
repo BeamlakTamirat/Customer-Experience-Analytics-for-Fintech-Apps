@@ -1,0 +1,10 @@
+.venv
+/data
+.csv
+__pycache__
+.vscode
+launch.json
+.log
+scraper.log
+.env
+history.log
